@@ -1,0 +1,87 @@
+.container>*{
+            border: 2px solid red;
+            background-color: aqua;
+            padding: 30px;
+           
+        }
+
+header{
+     grid-area: header; /* aikhane j kono nam deoya jabe.  */
+}
+
+nav{
+    grid-area: navbar;
+}
+
+main{
+    grid-area: main;
+}
+
+#sidebar{
+    grid-area: slidebar;
+}
+
+#advertise{
+    grid-area: advertise;
+}
+
+footer{
+    grid-area: footer;
+}
+
+.container{
+     display: grid; /*aikhane shudu grid deoyate r konokicu show korbe na. kintu erpor attribute gula deoyar maddhome design ta show korbe. */
+
+    gap: 20px;
+    grid-template-areas: 
+    /* aikhane jodi pura page k 4 ta vag kori tahole oi hisabe bosaite hobe. header upore pura jayga niye thkabe .taile 1st line e 4 ta header bosbe. tarporer line 1 ta nav bar, baki 2 ta part main & last part e sidebar thakbe.upore gride area te j nam diyeci sei nam bosaite hobe. r aamra jodi puro page k 4 ta vag e vag kori tahole amader 4 ta kore part e likhte hobe. 1st line e header 4 ta, r porer line e navbar main main shudu ai 3 ta dilay kintu kaj korbe na. */
+                
+     "header header header header"
+     "navbar main main slidebar"
+     "navbar main main advertise"
+     "footer footer footer footer"
+    
+    ;
+
+    }
+
+
+@media screen and (max-width:576px)  {
+
+    .container{
+
+           
+            grid-template-areas: 
+        
+            "header "
+            "navbar "
+            "main"
+            "slidebar"
+            "advertise"
+            "footer"
+            
+    ;
+
+
+    }
+    
+}
+
+
+@media screen and (min-width:576px) and (max-width:992px) {
+    
+     .container{
+
+           
+            grid-template-areas: 
+        
+            "header header header "
+            "navbar navbar navbar"
+            "slidebar main main"
+            "advertise footer footer"
+            
+            
+    ;
+
+}
+}

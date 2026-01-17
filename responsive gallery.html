@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive gallery</title>
+
+    <style>
+
+        .container{
+            display: grid;
+            gap: 5px;
+            grid-template-columns: repeat(6, 1fr);
+            grid-template-rows: repeat(6, 85px);
+            
+            
+        }
+
+        img{
+            width: 100%;
+            height: 100%;
+        }
+
+        .div-1{
+            grid-column: span 6;
+            grid-row: span 2;
+            /* atar mane holo div-1 column (vertically) borabor 6 column & row(horizontal) borabor 2 ghor kore nibe */
+        }
+
+        .div-2, .div-3, .div-6, .div-8{
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+
+        
+
+        .div-4, .div-5{
+            grid-column: span 2;
+            grid-row: span 1;
+        }
+      
+        
+        @media screen and (max-width:576px) {
+            .container{
+                /* display: block; */
+                /* aivabe display:block kore dileo 576px er chobi gulo aktar por akta niche colay asbe. r ata korte na caile nicher way diyeo kora jay. */
+
+            display: grid;
+            gap: 5px;
+            grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .div-1, .div-2  ,.div-7, .div-3, .div-6, .div-8, .div-4, .div-5{
+                grid-row: span 1;
+                grid-column: span 1;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+    <!-- .container>.div-$*3>img -->
+     <div class="container">
+        <div class="div-1"><img src="github source by PH/images/A.jpg" alt=""></div>
+        <div class="div-2"><img src="github source by PH/images/B.jpg" alt=""></div>
+        <div class="div-3"><img src="github source by PH/images/C.jpg" alt=""></div>
+        <div class="div-4"><img src="github source by PH/images/D.jpg" alt=""></div>
+        <div class="div-5"><img src="github source by PH/images/E.jpg" alt=""></div>
+        <div class="div-6"><img src="github source by PH/images/F.jpg" alt=""></div>
+        <div class="div-7"><img src="github source by PH/images/G.jpg" alt=""></div>
+        <div class="div-7"><img src="github source by PH/images/G.jpg" alt=""></div>
+        <div class="div-8"><img src="github source by PH/images/H.jpg" alt=""></div>
+        <div class="div-7"><img src="github source by PH/images/G.jpg" alt=""></div>
+        <div class="div-7"><img src="github source by PH/images/G.jpg" alt=""></div>
+        
+     </div>
+</body>
+</html>
